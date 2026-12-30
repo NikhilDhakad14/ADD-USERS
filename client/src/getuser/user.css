@@ -1,0 +1,179 @@
+
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap');
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Inter', sans-serif;
+    background: #f4f6fb;
+    color: #1e293b;
+}
+
+.userPage {
+    max-width: 1200px;
+    margin: 60px auto;
+    padding: 0 25px;
+}
+
+.userHeader {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 30px;
+}
+
+.userHeader h2 {
+    font-size: 28px;
+    font-weight: 800;
+    color: #172554;
+    margin-bottom: 7px;
+}
+
+.userHeader p {
+    color: #64748b;
+    font-size: 14px;
+    margin: 0;
+}
+
+.addUserBtn {
+    background: #4f46e5;
+    color: white;
+    border: none;
+    padding: 12px 20px;
+    border-radius: 9px;
+    font-size: 14px;
+    font-weight: 600;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.addUserBtn:hover {
+    background: #3730a3;
+    transform: translateY(-2px);
+}
+
+.userTable {
+    background: white;
+    padding: 15px;
+    border-radius: 15px;
+    box-shadow: 0 5px 25px rgba(0, 0, 0, 0.05);
+    overflow-x: auto;
+}
+
+.userTable .table {
+    margin-bottom: 0;
+    min-width: 650px;
+}
+
+.userTable thead th {
+    background: #f8fafc;
+    color: #64748b;
+    font-size: 12px;
+    font-weight: 700;
+    text-transform: uppercase;
+    letter-spacing: 0.7px;
+    padding: 18px 15px;
+    border-bottom: 1px solid #e2e8f0;
+    white-space: nowrap;
+}
+
+.userTable tbody td {
+    padding: 18px 15px;
+    color: #475569;
+    font-size: 14px;
+    font-weight: 500;
+    border-bottom: 1px solid #f1f5f9;
+}
+
+.userTable tbody tr {
+    transition: 0.2s;
+}
+
+.userTable tbody tr:hover td {
+    background: #f8faff;
+}
+
+.userTable tbody tr:last-child td {
+    border-bottom: none;
+}
+
+.userInfo {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    color: #1e293b;
+    font-weight: 700;
+}
+
+.userAvatar {
+    width: 36px;
+    height: 36px;
+    background: #e0e7ff;
+    color: #4338ca;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-weight: 700;
+}
+
+.actionButtons {
+    display: flex;
+    gap: 8px;
+}
+
+.updateBtn,
+.deleteBtn {
+    border: none;
+    padding: 8px 13px;
+    border-radius: 7px;
+    font-size: 12px;
+    font-weight: 600;
+    cursor: pointer;
+    transition: 0.2s;
+}
+
+.updateBtn {
+    background: #e0e7ff;
+    color: #4338ca;
+}
+
+.updateBtn:hover {
+    background: #4338ca;
+    color: white;
+}
+
+.deleteBtn {
+    background: #fee2e2;
+    color: #dc2626;
+}
+
+.deleteBtn:hover {
+    background: #dc2626;
+    color: white;
+}
+
+@media (max-width: 600px) {
+    .userPage {
+        margin: 30px auto;
+        padding: 0 12px;
+    }
+
+    .userHeader {
+        align-items: flex-start;
+        gap: 15px;
+        flex-direction: column;
+    }
+
+    .userHeader h2 {
+        font-size: 23px;
+    }
+}
+.updateBtn,
+.addUserBtn {
+    text-decoration: none;
+}
